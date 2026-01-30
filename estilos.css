@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(to bottom, #ffd6e8, #fff);
+  text-align: center;
+  color: #ff4d88;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 50px 20px;
+}
+
+h1 {
+  font-size: 3em;
+  animation: latido 1.5s infinite;
+}
+
+@keyframes latido {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.mensaje {
+  max-width: 800px;
+  margin: auto;
+  background: rgba(255, 240, 246, 0.95);
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  font-size: 1.25em;
+}
+
+.pregunta {
+  font-size: 1.6em;
+}
+
+button {
+  background: linear-gradient(45deg, #ff80b3, #ff4d88);
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  color: white;
+  font-size: 1.1em;
+  cursor: pointer;
+  margin: 15px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  font-size: 1em;
+}
+
+/* Corazones flotando */
+.corazones::before {
+  content: "💖 💕 💘 💗 💓";
+  position: fixed;
+  width: 100%;
+  top: -10px;
+  font-size: 2em;
+  animation: caer 8s linear infinite;
+}
+
+@keyframes caer {
+  0% { transform: translateY(-50px); opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+/* Extra San Valentín */
+.san-valentin h1 {
+  color: #ff1a75;
+}
